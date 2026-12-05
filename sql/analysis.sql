@@ -33,6 +33,7 @@ SELECT count_floors_pre_eq AS floors,
        ROUND(100.0 * AVG(damage_grade = 3), 1) AS pct_severe
 FROM buildings
 GROUP BY count_floors_pre_eq
+HAVING COUNT(*) >= 100
 ORDER BY floors;
 
 -- name: severe_by_age
