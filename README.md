@@ -6,14 +6,21 @@ SQL + Python analysis of ~260k surveyed buildings after the 2015 Gorkha earthqua
 Which building characteristics (materials, height, age, region) were associated with severe (grade 3) damage?
 
 ## Key findings
-> Fill this in after running the analysis, using your own numbers.
+1. **Material mattered most.** 38.2% of buildings with mud-mortar-stone
+   suffered grade 3 damage, and 37.2% of adobe/mud buildings. Engineered
+   reinforced concrete had only 1.8%, about 21 times lower. Cement-mortar brick
+   (5.6%) and non-engineered RC (12.7%) also did far better than mud-based
+   construction.
+2. **Height was not a simple "taller = worse".** Severe damage rose from 26.4%
+   (1 floor) to 32.0% (2 floors) and peaked at 44.2% for 3 floors, then fell
+   for taller buildings (24.8% at 4 floors, 11.0% at 6). Buildings above 6
+   floors are very few (under 40 each), so those numbers are not reliable.
+3. **Newer buildings did better.** Buildings aged 0-10 years had 27.7% severe
+   damage, versus 36-39% for buildings older than 10 years. The rate does not
+   keep rising with age after about 30 years.
 
-1. [Material finding, e.g. "X% of mud-mortar-stone buildings suffered grade 3 damage vs Y% for engineered RC"]
-2. [Floors finding]
-3. [Age finding]
-
-![Damage by material](charts/material.png)
-![Damage by floors](charts/floors.png)
+Note: material groups overlap, since one building can have several superstructure
+materials, so the group sizes add up to more than the total number of buildings.
 
 ## Tools
 Python, pandas, SQLite, SQL, matplotlib
